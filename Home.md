@@ -21,7 +21,7 @@
 ![image](https://github.com/tadhondup/tadhon.github.io/assets/28945342/d741fd11-b533-404a-97d5-d1cb21ee5e46)
 
 ### གསུམ་པ། དེ་དང་འབྲེལ་ཡོད་ཀྱི་ཤེས་བྱ་འགའ་ངོ་སྤྲོད།
-1. Copilot རིག་ནུས་ཀྱི་རམ་འདེགས་བྱེད་ཚུལ་དང་།
-2. 
+1. འདྲ་པར་ལ་བལྟས་ཏེ་འགྲེལ་བཤད་ཁ་སྣོན་བྱེད་ཚུལ་དང་།
+2. Copilot རིག་ནུས་ཀྱི་རམ་འདེགས་བྱེད་ཚུལ།
 
 ![image](https://github.com/tadhondup/tadhon.github.io/assets/28945342/d741fd11-b533-404a-97d5-d1cb21ee5e46)
