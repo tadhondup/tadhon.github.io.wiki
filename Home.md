@@ -12,7 +12,8 @@
 1. **Bing Translator** ཡིག་བསྒྱུར་དྲ་ཚིགས་དང་།
 2. **Bing AI image generator** རིག་ནུས་འདྲ་པར་བཟོ་བྱེད་དྲ་ཚིགས་གཉིས།
 
-![image](https://github.com/tadhondup/tadhon.github.io/assets/28945342/d741fd11-b533-404a-97d5-d1cb21ee5e46)
+[![VIDEO ALT TEXT](https://github.com/tadhondup/tadhon.github.io/assets/28945342/d741fd11-b533-404a-97d5-d1cb21ee5e46)](https://youtu.be/mxaL0fu5K4g "How to use Bing AI image generator with Tibetan prompt (1/3)")
+
 
 ### གཉིས་པ། དམིགས་འབེན་འདྲ་པར་གྱི་འགྲེལ་བཤད་འབྲི་ཚུལ།
 1. བོད་ཡིག་སྤྱད་དེ་རང་ཉིད་ཀྱིས་བཟོ་འདོད་པའི་འདྲ་པར་གྱི་འགྲེལ་བཤད་prompt འབྲི་ཚུལ་དང་།
