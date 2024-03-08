@@ -19,10 +19,12 @@
 1. བོད་ཡིག་སྤྱད་དེ་རང་ཉིད་ཀྱིས་བཟོ་འདོད་པའི་འདྲ་པར་གྱི་འགྲེལ་བཤད་prompt འབྲི་ཚུལ་དང་།
 2. དེ་ཡིག་བསྒྱུར་བྱས་ཏེ་རིག་ནུས་ལ་འདྲ་པར་དངོས་སུ་བཟོ་འཇུག་རྒྱུ།
 
-![image](https://github.com/tadhondup/tadhon.github.io/assets/28945342/d741fd11-b533-404a-97d5-d1cb21ee5e46)
+[![VIDEO ALT TEXT](https://github.com/tadhondup/tadhon.github.io/assets/28945342/d741fd11-b533-404a-97d5-d1cb21ee5e46)](https://youtu.be/uZFTf-URB84 "How to use Bing AI image generator with Tibetan prompt (2/3)")
+
+
 
 ### གསུམ་པ། དེ་དང་འབྲེལ་ཡོད་ཀྱི་ཤེས་བྱ་འགའ་ངོ་སྤྲོད།
 1. འདྲ་པར་ལ་བལྟས་ཏེ་འགྲེལ་བཤད་ཁ་སྣོན་བྱེད་ཚུལ་དང་།
 2. Copilot རིག་ནུས་ཀྱི་རམ་འདེགས་བྱེད་ཚུལ།
 
-![image](https://github.com/tadhondup/tadhon.github.io/assets/28945342/d741fd11-b533-404a-97d5-d1cb21ee5e46)
+[![VIDEO ALT TEXT](https://github.com/tadhondup/tadhon.github.io/assets/28945342/d741fd11-b533-404a-97d5-d1cb21ee5e46)](https://youtu.be/gBiEPeR7Hxg "How to use Bing AI image generator with Tibetan prompt (3/3)")
